@@ -1,0 +1,1 @@
+{"schema":1,"version":1,"updatedAt":"2026-12-10","note":"初始内容包：英语单词、408/数学题库、408背诵卡","packages":[{"type":"words","file":"words.json","count":7},{"type":"questions","file":"questions.json","count":24},{"type":"cards","file":"cards.json","count":16}]}
