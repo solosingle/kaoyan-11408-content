@@ -1,1 +1,1 @@
-{"subject":"ds","count":29,"index":"book/ds/","note":"数据结构完整节点详解已拆分为 29 个单节点文件，见同目录 ds/ 下 ds1.json 至 ds29.json，由 manifest v3 的 book 包 files 引用"}
+{"subject":"ds","count":29,"index":"book/ds/","note":"ds 完整节点详解已拆分为 29 个单节点文件，见同目录，由 manifest v4 的 book 包 files 引用"}
