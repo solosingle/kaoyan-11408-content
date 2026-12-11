@@ -1,1 +1,109 @@
-{"schema":1,"version":4,"updatedAt":"2026-12-11","note":"408教材级完整详解：数据结构29 + 计算机组成原理23（含考频/原理/公式/易错/例题）+ 高频单词/题库/背诵卡","packages":[{"type":"words","file":"words.json","count":105},{"type":"questions","file":"questions.json","count":100},{"type":"cards","file":"cards.json","count":16},{"type":"book","subject":"co","files":["book/co/co1.json","book/co/co2.json","book/co/co3.json","book/co/co4.json","book/co/co5.json","book/co/co6.json","book/co/co7.json","book/co/co8.json","book/co/co9.json","book/co/co10.json","book/co/co11.json","book/co/co12.json","book/co/co13.json","book/co/co14.json","book/co/co15.json","book/co/co16.json","book/co/co17.json","book/co/co18.json","book/co/co19.json","book/co/co20.json","book/co/co21.json","book/co/co22.json","book/co/co23.json"],"count":23},{"type":"book","subject":"ds","files":["book/ds/ds1.json","book/ds/ds2.json","book/ds/ds3.json","book/ds/ds4.json","book/ds/ds5.json","book/ds/ds6.json","book/ds7.json","book/ds/ds8.json","book/ds/ds9.json","book/ds/ds10.json","book/ds/ds11.json","book/ds/ds12.json","book/ds/ds13.json","book/ds/ds14.json","book/ds/ds15.json","book/ds/ds16.json","book/ds/ds17.json","book/ds/ds18.json","book/ds/ds19.json","book/ds/ds20.json","book/ds/ds21.json","book/ds/ds22.json","book/ds/ds23.json","book/ds/ds24.json","book/ds/ds25.json","book/ds/ds26.json","book/ds/ds27.json","book/ds/ds28.json","book/ds/ds29.json"],"count":29}]}
+{
+ "schema": 1,
+ "version": 5,
+ "updatedAt": "2026-12-11",
+ "note": "题库扩充至249题：新增149题分4包（数据结构95+组成原理87，ds29/co23节点全覆盖，含解析与出处），保留教材级详解与高频单词/背诵卡",
+ "packages": [
+  {
+   "type": "words",
+   "file": "words.json",
+   "count": 105
+  },
+  {
+   "type": "questions",
+   "file": "questions.json",
+   "count": 100
+  },
+  {
+   "type": "questions",
+   "file": "questions_2.json",
+   "count": 40
+  },
+  {
+   "type": "questions",
+   "file": "questions_3.json",
+   "count": 40
+  },
+  {
+   "type": "questions",
+   "file": "questions_4.json",
+   "count": 40
+  },
+  {
+   "type": "questions",
+   "file": "questions_5.json",
+   "count": 29
+  },
+  {
+   "type": "cards",
+   "file": "cards.json",
+   "count": 16
+  },
+  {
+   "type": "book",
+   "subject": "co",
+   "files": [
+    "book/co/co1.json",
+    "book/co/co2.json",
+    "book/co/co3.json",
+    "book/co/co4.json",
+    "book/co/co5.json",
+    "book/co/co6.json",
+    "book/co/co7.json",
+    "book/co/co8.json",
+    "book/co/co9.json",
+    "book/co/co10.json",
+    "book/co/co11.json",
+    "book/co/co12.json",
+    "book/co/co13.json",
+    "book/co/co14.json",
+    "book/co/co15.json",
+    "book/co/co16.json",
+    "book/co/co17.json",
+    "book/co/co18.json",
+    "book/co/co19.json",
+    "book/co/co20.json",
+    "book/co/co21.json",
+    "book/co/co22.json",
+    "book/co/co23.json"
+   ],
+   "count": 23
+  },
+  {
+   "type": "book",
+   "subject": "ds",
+   "files": [
+    "book/ds/ds1.json",
+    "book/ds/ds2.json",
+    "book/ds/ds3.json",
+    "book/ds/ds4.json",
+    "book/ds/ds5.json",
+    "book/ds/ds6.json",
+    "book/ds/ds7.json",
+    "book/ds/ds8.json",
+    "book/ds/ds9.json",
+    "book/ds/ds10.json",
+    "book/ds/ds11.json",
+    "book/ds/ds12.json",
+    "book/ds/ds13.json",
+    "book/ds/ds14.json",
+    "book/ds/ds15.json",
+    "book/ds/ds16.json",
+    "book/ds/ds17.json",
+    "book/ds/ds18.json",
+    "book/ds/ds19.json",
+    "book/ds/ds20.json",
+    "book/ds/ds21.json",
+    "book/ds/ds22.json",
+    "book/ds/ds23.json",
+    "book/ds/ds24.json",
+    "book/ds/ds25.json",
+    "book/ds/ds26.json",
+    "book/ds/ds27.json",
+    "book/ds/ds28.json",
+    "book/ds/ds29.json"
+   ],
+   "count": 29
+  }
+ ]
+}
